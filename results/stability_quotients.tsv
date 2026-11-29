@@ -1,0 +1,17 @@
+label	quotient	flux	N	stable	g2	g2_lower	delta
+6Y	Z6	Y6=1/6, T3L=1/2, T3c=1/2, T8c=-1/6	4	True	2	2	2
+6Y	Z6	Y6=1/6, T3L=1/2, T8c=1/3	4	True	2	2	2
+6Y	Z3	Y6=1/3, T3c=1/2, T8c=1/6	6	True	3	3	3
+6Y	Z3	Y6=1/3, T8c=-1/3	6	True	3	3	3
+6Y	Z2	Y6=1/2, T3L=1/2	9	True	6	6	3
+6Y	1	Y6=1	18	True	None	4	None
+6Y	1	Y6=1, T3c=1/2, T8c=1/2	18	False	None	4	None
+MRW	Z6	X=1	3	True	3	3	3
+MRW	Z6	X=1, T3c=1/2, T8c=1/2	5	False	4	4	3
+MRW	Z3	X=1	3	True	3	3	3
+MRW	Z3	X=1, T3c=1/2, T8c=1/2	5	False	4	4	3
+MRW	Z2	X=1	3	True	3	3	3
+MRW	Z2	X=1, T3c=1/2, T8c=1/2	5	False	4	4	3
+MRW	1	X=1	3	True	3	3	3
+MRW	1	X=1, T3c=1/2, T8c=1/2	5	False	4	4	3
+6Y	Z2	Y6=1/2, T3L=1/2, T3c=1/2, T8c=1/2	10	False	None	4	None

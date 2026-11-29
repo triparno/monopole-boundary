@@ -1,0 +1,17 @@
+label	quotient	flux	N	g2	g2_lower	g2_status	delta	delta_lower	delta_status
+6Y	Z6	Y6=1/6, T3L=1/2, T3c=1/2, T8c=-1/6	4	2	2	exact	2	2	exact
+6Y	Z6	Y6=1/6, T3L=1/2, T8c=1/3	4	2	2	exact	2	2	exact
+6Y	Z3	Y6=1/3, T3c=1/2, T8c=1/6	6	3	3	exact	3	3	exact
+6Y	Z3	Y6=1/3, T8c=-1/3	6	3	3	exact	3	3	exact
+6Y	Z2	Y6=1/2, T3L=1/2	9	6	6	exact	3	3	exact
+6Y	1	Y6=1	18	None	4	bound	None	None	not run
+6Y	1	Y6=1, T3c=1/2, T8c=1/2	18	None	4	bound	None	None	not run
+MRW	Z6	X=1	3	3	3	exact	3	3	exact
+MRW	Z6	X=1, T3c=1/2, T8c=1/2	5	4	4	exact	3	3	exact
+MRW	Z3	X=1	3	3	3	exact	3	3	exact
+MRW	Z3	X=1, T3c=1/2, T8c=1/2	5	4	4	exact	3	3	exact
+MRW	Z2	X=1	3	3	3	exact	3	3	exact
+MRW	Z2	X=1, T3c=1/2, T8c=1/2	5	4	4	exact	3	3	exact
+MRW	1	X=1	3	3	3	exact	3	3	exact
+MRW	1	X=1, T3c=1/2, T8c=1/2	5	4	4	exact	3	3	exact
+6Y	Z2	Y6=1/2, T3L=1/2, T3c=1/2, T8c=1/2	10	None	4	bound	None	None	not run

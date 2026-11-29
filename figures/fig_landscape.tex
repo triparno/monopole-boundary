@@ -1,0 +1,41 @@
+\begin{tikzpicture}[line width=0.5pt, font=\small]
+\begin{axis}[name=main, scale only axis, width=5.75cm, height=5.0cm, xmin=6, xmax=46, ymin=6, ymax=46,
+  axis line style={line width=0.5pt}, every tick/.style={black, line width=0.5pt},
+  xlabel={modes bound at the core, \(N\)}, ylabel={unpaired modes, \(N-z\)},
+  xtick={12,20,28,36,44}, ytick={12,20,28,36,44},
+  tick label style={font=\small}, label style={font=\small},
+  legend style={draw=none, fill=none, font=\small, at={(0.0,1.0)}, anchor=north west,
+    inner sep=1pt, row sep=-1pt},
+  legend cell align=left]
+\addplot[black!60, dashed, line width=0.5pt, domain=6:46, forget plot] {x};
+\node[black!70, font=\small, rotate=41, anchor=south, inner sep=4pt] at (axis cs:39.5,39.5) {\(z=0\)};
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=1.90pt] coordinates {(15,14) (16,15) (17,14) (18,15) (18,16) (18,18) (20,16) (20,18) (22,18) (22,20) (23,21) (24,20) (25,21) (26,24) (27,25) (27,26) (28,24) (29,25) (29,26) (29,27) (31,27) (32,29) (32,31) (33,30) (35,32) (35,34) (35,35) (37,34) (37,36) (37,37) (38,37) (39,39) (40,37) (40,40) (41,40) (44,44)};
+\addlegendentry{no boundary with \(\Delta\leq2\)}
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=2.15pt, forget plot] coordinates {(13,12) (14,14) (15,12) (16,16) (17,17) (19,16) (23,20) (25,22) (27,24) (36,36) (38,38)};
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=2.34pt, forget plot] coordinates {(15,15) (17,16) (19,18) (19,19) (20,17) (20,20) (21,18) (21,20) (24,21) (25,24) (26,23) (29,28) (30,29) (31,28) (33,32)};
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=2.50pt, forget plot] coordinates {(18,17) (23,22) (28,28)};
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=2.64pt, forget plot] coordinates {(22,21) (22,22) (24,23) (26,26) (28,25) (30,27) (31,30)};
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=2.77pt, forget plot] coordinates {(21,21) (31,31) (32,32) (33,33)};
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=2.89pt, forget plot] coordinates {(24,24) (25,25) (29,29)};
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=3.00pt, forget plot] coordinates {(23,23) (26,25) (28,27)};
+\addplot[only marks, mark=*, draw=black!60, fill=black!12, line width=0.5pt, mark size=3.10pt, forget plot] coordinates {(27,27) (30,30) (34,34)};
+\addplot[only marks, mark=*, draw=black, fill=black, line width=0.5pt, mark size=1.90pt] coordinates {(16,15) (20,20) (24,24) (28,28) (32,32)};
+\addlegendentry{boundary with \(\Delta\leq2\)}
+\addplot[only marks, mark=*, draw=black, fill=white, line width=0.5pt, mark size=1.90pt] coordinates {(33,30) (34,33) (38,36) (39,36) (40,36) (44,44)};
+\addlegendentry{not completed}
+\addplot[only marks, mark=star, mark size=3pt, line width=1.2pt, black] coordinates {(12,12)};
+\addlegendentry{observed, \(6Y\)}
+\node[font=\small, anchor=south east] at (axis cs:11.7,12.4) {\(6Y\)};
+\draw[black!70, line width=0.5pt] (axis cs:13,12) -- (axis cs:18,8.6) node[right, font=\small, inner sep=1pt] {\(F_{3}, G_{3}\)};
+\draw[black!70, line width=0.5pt] (axis cs:15,12) -- (axis cs:20,11.8) node[right, font=\small, inner sep=1pt] {\(F_{9}, G_{9}\)};
+\end{axis}
+\begin{axis}[at={(main.south west)}, anchor=south west, scale only axis, width=5.75cm, height=5.0cm,
+  axis line style={line width=0.5pt}, every tick/.style={black, line width=0.5pt},
+  xmin=6, xmax=46, ymin=6, ymax=46, axis x line=none, axis y line*=right,
+  ytick={12,20,28,36,44},
+  yticklabels={\(8\),\(32\),\(128\),\(512\),\(2048\)},
+  ylabel={smallest \(g^2\) allowed at \(\Delta\leq2\)},
+  tick label style={font=\small}, label style={font=\small}]
+\addplot[draw=none, forget plot] coordinates {(6,6)};
+\end{axis}
+\end{tikzpicture}
